@@ -2,5 +2,18 @@
     xmlns:mvc="sap.ui.core.mvc"
     xmlns="sap.m">
     <Page id="page" title="{i18n>title}">
+    <content>
+ 
+    <Panel id="panel1" headerText="{i18n>selectionScreen}">
+        <Label  id="lbShipName"  text="{i18n>ShipName}" class="sapUiSmallMargin"/>
+         <Input id="ShipName" width="20px" class="sapUiSmallMarginEnd" />
+         <Label id="lbCountry" text="{i18n>Country}" class="sapUiSmallMargin"/>
+        <!-- <Input ID='ShipName' width="20px" class="sapUiSmallMarginEnd" ></Input>
+        <Label ID='lbCountry' text="Country" class="sapUiSmallMargin">
+         -->
+    </Panel>
+
+        <!-- <Button text="{i18n>buttonText}" press="onPress"/> -->
+    </content> 
     </Page>
 </mvc:View>
